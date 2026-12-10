@@ -25,5 +25,5 @@ Studying Computer Science, sharpening my algorithmic skills, and building things
 
 ### 📫 Connect with me
 - Telegram: [@sayancp](https://t.me/sayancp)
-- Codeforces: [N.Nurmakov](https://codeforces.com/profile/N.Nurmakov)
+- Codeforces: [N.Nurmakov](https://codeforces.com/profile/kareyev)
 - Email: [kareyevk@gmail.com](mailto:kareyevk@gmail.com)
